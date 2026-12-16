@@ -1,0 +1,234 @@
+
+
+:root {
+    --primary-color: #006d77;
+    --secondary-color: #004e56;
+    --accent-color: #ffd166;
+    --background-color: #f4fbfc;
+    --text-color: #263238;
+    --card-color: #ffffff;
+    --font-main: Arial, sans-serif;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+
+h1 {
+    font-size: clamp(24px, 4vw, 32px);
+}
+
+h2 {
+    font-size: clamp(24px, 3vw, 36px);
+}
+
+p {
+    font-size: clamp(15px, 2vw, 18px);
+}
+
+
+header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h1 {
+    font-size: clamp(22px, 3vw, 28px);
+}
+
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--accent-color);
+}
+
+#home {
+    min-height: 450px;
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.45),
+            rgba(0, 0, 0, 0.45)
+        ),
+        url("../images/dahican-beach.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    text-align: center;
+    padding: 150px 20px;
+}
+
+#home h2 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+#home p {
+    margin-bottom: 25px;
+}
+
+
+
+.button,
+button {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: var(--text-color);
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover,
+.button:hover {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+
+main section {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+main h2 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+main p {
+    max-width: 800px;
+    margin: 0 auto 20px;
+}
+
+
+
+main img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+
+
+form {
+    max-width: 500px;
+    margin: 30px auto;
+    text-align: left;
+    background-color: var(--card-color);
+    padding: 25px;
+    border-radius: 10px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: var(--font-main);
+}
+
+
+footer {
+    background-color: var(--secondary-color);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+
+body.dark-mode {
+    --background-color: #182528;
+    --text-color: #f4fbfc;
+    --card-color: #26383c;
+    --primary-color: #168b91;
+    --secondary-color: #102326;
+}
+
+body.dark-mode main h2 {
+    color: #5ed4d4;
+}
+
+body.dark-mode input,
+body.dark-mode select,
+body.dark-mode textarea {
+    background-color: #26383c;
+    color: white;
+    border-color: #60777b;
+}
+
+
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        padding: 20px;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    #home {
+        min-height: 350px;
+        padding: 110px 20px;
+    }
+
+    main section {
+        padding: 40px 20px;
+    }
+
+    form {
+        padding: 15px;
+    }
+}
