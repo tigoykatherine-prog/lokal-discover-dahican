@@ -292,3 +292,67 @@ body.dark-mode textarea {
         grid-template-columns: 1fr;
     }
 }   
+/* Mobile Navigation */
+#menuToggle {
+    display: none;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    #menuToggle {
+        display: block;
+        margin: 10px auto;
+    }
+
+    #mainNav {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    #mainNav.show {
+        display: flex;
+    }
+}
+/* Search and Category Filter */
+.filter-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 25px auto;
+    padding: 10px;
+}
+
+.filter-container input,
+.filter-container select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    min-width: 220px;
+}
+
+.filter-container input:focus,
+.filter-container select:focus {
+    outline: 2px solid var(--primary-color);
+}
+/* Contact Form Validation Messages */
+.error-message {
+    display: block;
+    color: #d62828;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+input:invalid,
+select:invalid {
+    border-color: #d62828;
+}

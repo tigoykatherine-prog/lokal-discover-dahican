@@ -27,15 +27,19 @@
             <h2>Contact Us</h2>
             <p>Have questions about visiting Dahican Beach? Send us a message.</p>
 
-            <form>
+           <form id="contactForm" novalidate>
+            <p id="formStatus" aria-live="polite"></p>
                 <label for="name">Full Name:</label>
                 <input type="text" id="name" name="name" required>
+                <small class="error-message" id="nameError"></small>
 
                 <label for="email">Email Address:</label>
                 <input type="email" id="email" name="email" required>
+                <small class="error-message" id="emailError"></small>
 
                 <label for="phone">Contact Number:</label>
                 <input type="tel" id="phone" name="phone">
+                <small class="error-message" id="phoneError"></small>
 
                 <label for="date">Preferred Visit Date:</label>
                 <input type="date" id="date" name="date">
@@ -48,6 +52,7 @@
                     <option value="skimboarding">Skimboarding</option>
                     <option value="sightseeing">Sightseeing</option>
                 </select>
+                <small class="error-message" id="activityError"></small>
 
                 <label for="message">Your Message:</label>
                 <textarea id="message" name="message" rows="5"></textarea>

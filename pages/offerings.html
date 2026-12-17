@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -11,54 +12,50 @@
 
     <header>
         <h1>Discover Dahican</h1>
-        <nav>
-            <a href="../index.html">Home</a>
-            <a href="about.html">About</a>
-            <a href="offerings.html">Attractions</a>
-            <a href="gallery.html">Gallery</a>
-            <a href="contact.html">Contact</a>
-            <a href="travel-guide.html">Travel Guide</a>
-        </nav>
+       <button id="menuToggle" aria-expanded="false" aria-controls="mainNav">
+    Menu
+</button>
+
+<nav id="mainNav">
+    <a href="../index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="offerings.html">Attractions</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+    <a href="travel-guide.html">Travel Guide</a>
+</nav>
         <button id="darkModeBtn" type="button">Dark Mode</button>
     </header>
-    <main>
-    <section>
-        <h2>Explore Dahican Activities</h2>
-        <p>Discover the activities you can enjoy at Dahican Beach.</p>
-
-        <div class="card-container">
-
-            <div class="activity-card">
-                <h3>Swimming</h3>
-                <p>Enjoy the refreshing waters of Dahican Beach.</p>
-            </div>
-
-            <div class="activity-card">
-                <h3>Surfing</h3>
-                <p>Experience the waves and enjoy surfing.</p>
-            </div>
-
-            <div class="activity-card">
-                <h3>Skimboarding</h3>
-                <p>Discover one of the popular beach activities in Dahican.</p>
-            </div>
-
-            <div class="activity-card">
-                <h3>Beach Relaxation</h3>
-                <p>Relax, enjoy the scenery, and appreciate the beach.</p>
-            </div>
-
-        </div>
-    </section>
-</main>
 
     <main>
         <section>
-            <h2>Attractions and Activities</h2>
-            <p>Discover the experiences waiting for you at Dahican Beach.</p>
+            <h2>Explore Dahican Activities</h2>
+            <p>Discover the activities you can enjoy at Dahican Beach.</p>
+            <div class="filter-container">
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search activities..."
+    >
+
+    <select id="categoryFilter">
+        <option value="all">All Categories</option>
+        <option value="Water Activities">Water Activities</option>
+        <option value="Beach Activities">Beach Activities</option>
+        <option value="Exploration">Exploration</option>
+    </select>
+</div>
+<p id="resultsCount" style="text-align: center;"></p>
+<p id="loadingMessage" style="text-align: center;">Loading activities...</p>
+<p id="errorMessage" style="text-align: center; color: red;"></p>
+            <div class="card-container" id="offeringsContainer">
+            </div>
         </section>
 
         <section>
+            <h2>Attractions and Activities</h2>
+            <p>Discover the experiences waiting for you at Dahican Beach.</p>
+
             <h2>Swimming</h2>
             <p>Enjoy the refreshing coastal waters while following local safety guidelines.</p>
 
@@ -76,6 +73,8 @@
     <footer>
         <p>© 2026 Discover Dahican. All Rights Reserved.</p>
     </footer>
-<script src="../js/script.js"></script>
+
+    <script src="../js/data.js"></script>
+    <script src="../js/script.js"></script>
 </body>
 </html>

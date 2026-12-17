@@ -1,0 +1,42 @@
+[
+    {
+        "name": "Swimming",
+        "category": "Water Activities",
+        "description": "Enjoy the refreshing waters of Dahican Beach."
+    },
+    {
+        "name": "Surfing",
+        "category": "Water Activities",
+        "description": "Experience the waves of Dahican."
+    },
+    {
+        "name": "Skimboarding",
+        "category": "Water Activities",
+        "description": "Try the popular skimboarding activity."
+    },
+    {
+        "name": "Beach Relaxation",
+        "category": "Beach Activities",
+        "description": "Relax and enjoy the beautiful beach scenery."
+    },
+    {
+        "name": "Beach Photography",
+        "category": "Beach Activities",
+        "description": "Capture memorable moments by the shore."
+    },
+    {
+        "name": "Sunrise Viewing",
+        "category": "Beach Activities",
+        "description": "Enjoy the peaceful morning scenery."
+    },
+    {
+        "name": "Beach Walking",
+        "category": "Beach Activities",
+        "description": "Take a relaxing walk along the shoreline."
+    },
+    {
+        "name": "Local Sightseeing",
+        "category": "Exploration",
+        "description": "Explore the beauty of the surrounding area."
+    }
+]
